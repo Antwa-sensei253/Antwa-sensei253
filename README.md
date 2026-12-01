@@ -121,5 +121,7 @@ Full-featured discussion forum with threaded comments, complete auth (register/l
 
 <p align="center">
   <img src="https://i.ibb.co/DfJk6W6w/5.jpg" width="220" alt="Cat photo 1" />
+  <img src="https://ibb.co/tpGcNKNY" width="220" alt="Cat photo 1" />
   <img src="https://i.ibb.co/h1chPs65/3.jpg" width="220" alt="Cat photo 2" />
+  <img src="https://ibb.co/vvhg71F5" width="220" alt="Cat photo 2" />
 </p>
