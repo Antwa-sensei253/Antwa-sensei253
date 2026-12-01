@@ -44,6 +44,9 @@
 
 ##  Featured Projects
 
+### [Waklah - Home Food Business](https://waklah.com)
+> Angular . .Net . Sql . Chatgpt API . Paymob
+
 ### [CYRA — AI Resume Platform](https://github.com/Antwa-sensei253/Cyra)
 > React · Django REST · PostgreSQL · Groq · Gemini API
 
