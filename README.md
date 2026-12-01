@@ -119,6 +119,6 @@ Full-featured discussion forum with threaded comments, complete auth (register/l
 ## Some Images of my CAT 🐱
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7f8e81be-cf79-4790-a580-32697995c06c" width="550" alt="Cat photo 1" />
-  <img src="https://github.com/user-attachments/assets/8c8ece54-ff6a-45a8-9a18-01561959c87a" width="550" alt="Cat photo 2" />
+  <img src="https://github.com/user-attachments/assets/7f8e81be-cf79-4790-a580-32697995c06c" width="400" alt="Cat photo 1" />
+  <img src="https://github.com/user-attachments/assets/8c8ece54-ff6a-45a8-9a18-01561959c87a" width="400" alt="Cat photo 2" />
 </p>
