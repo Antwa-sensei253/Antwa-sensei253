@@ -23,7 +23,7 @@
 ## 🌐 Socials
 
 <p>
-  <a href="www.linkedin.com/in/ahmed-elsayed--">
+  <a href="www.linkedin.com/in/im-ahmed-elsayed">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/Antwa-sensei253">
