@@ -116,14 +116,10 @@ Full-featured discussion forum with threaded comments, complete auth (register/l
 ---
 
 ---
+---
 ## Some Images of my CAT 🐱
 
 <p align="center">
-  <img src="./images/cat1.jpg" width="220" alt="Cat 1" />
-  <img src="./images/cat2.jpg" width="220" alt="Cat 2" />
-  <img src="./images/cat3.jpg" width="220" alt="Cat 3" />
-  <img src="./images/cat4.jpg" width="220" alt="Cat 4" />
-  <img src="./images/cat5.jpg" width="220" alt="Cat 5" />
-  <img src="./images/cat6.jpg" width="220" alt="Cat 6" />
-  <img src="./images/cat7.jpg" width="220" alt="Cat 7" />
+  <img src="https://i.ibb.co/DfJk6W6w/5.jpg" width="220" alt="Cat photo 1" />
+  <img src="https://i.ibb.co/h1chPs65/3.jpg" width="220" alt="Cat photo 2" />
 </p>
