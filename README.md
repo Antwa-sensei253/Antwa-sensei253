@@ -116,7 +116,7 @@ Full-featured discussion forum with threaded comments, complete auth (register/l
 
 ---
 
-## Some Images of my CAT 🐱
+## Some Images of my CAT
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/7f8e81be-cf79-4790-a580-32697995c06c" width="400" alt="Cat photo 1" />
