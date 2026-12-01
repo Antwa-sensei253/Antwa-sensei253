@@ -1,4 +1,3 @@
-<img width="1599" height="1200" alt="3" src="https://github.com/user-attachments/assets/16733d7c-e581-47f3-a8d8-5d9b52da914e" />
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2563EB&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;Django+%26+ASP.NET+Core+Backend;React+Frontend;AI+%26+LLM+Integration;ITI+Scholar+2026" alt="Typing SVG" />
 </div>
@@ -121,11 +120,8 @@ Full-featured discussion forum with threaded comments, complete auth (register/l
 ## Some Images of my CAT 🐱
 
 <p align="center">
-  <img src="https://i.ibb.co/DfJk6W6w/5.jpg" width="220" alt="Cat photo 1" />
-  <img src="https://ibb.co/tpGcNKNY" width="220" alt="Cat photo 1" />
-  <img src="https://i.ibb.co/h1chPs65/3.jpg" width="220" alt="Cat photo 2" />
+  <img src="https://github.com/user-attachments/assets/7f8e81be-cf79-4790-a580-32697995c06c" width="220" alt="Cat photo 1" />
+  <img src="https://github.com/user-attachments/assets/8c8ece54-ff6a-45a8-9a18-01561959c87a" width="220" alt="Cat photo 1" />
 </p>
-<img width="1599" height="1200" alt="5" src="https://github.com/user-attachments/assets/7f8e81be-cf79-4790-a580-32697995c06c" />
-<img width="1599" height="1200" alt="3" src="https://github.com/user-attachments/assets/8c8ece54-ff6a-45a8-9a18-01561959c87a" />
 
 
