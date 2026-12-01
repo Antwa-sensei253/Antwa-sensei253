@@ -18,7 +18,7 @@
 ---
 ## 📄 Resume
 
-[![View Resume](https://img.shields.io/badge/View%20Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1k51RWELw-KNYTO-p-VWM3YMbyB5ZXYqM/view?usp=sharing)
+[![View Resume](https://img.shields.io/badge/View%20Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1aFY_kgmlhqRpGEap9j0eme560lULU8p2/view?usp=sharing)
 
 ## 🌐 Socials
 
