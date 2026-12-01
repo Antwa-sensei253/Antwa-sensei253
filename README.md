@@ -114,12 +114,16 @@ Full-featured discussion forum with threaded comments, complete auth (register/l
 </p>
 
 ---
-## Some Images of my CAT
 
-https://ibb.co/TxYPSZgB
-https://ibb.co/Rkqdj8Fg
-https://ibb.co/vvhg71F5
-https://ibb.co/9HVwNq8D
-https://ibb.co/tpGcNKNY
-https://ibb.co/DgmV9PzY
-https://ibb.co/fGvghLRz
+---
+## Some Images of my CAT 🐱
+
+<p align="center">
+  <img src="./images/cat1.jpg" width="220" alt="Cat 1" />
+  <img src="./images/cat2.jpg" width="220" alt="Cat 2" />
+  <img src="./images/cat3.jpg" width="220" alt="Cat 3" />
+  <img src="./images/cat4.jpg" width="220" alt="Cat 4" />
+  <img src="./images/cat5.jpg" width="220" alt="Cat 5" />
+  <img src="./images/cat6.jpg" width="220" alt="Cat 6" />
+  <img src="./images/cat7.jpg" width="220" alt="Cat 7" />
+</p>
